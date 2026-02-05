@@ -10,32 +10,32 @@ public class Main {
 
         System.out.println("---- ADD STUDENTS ----");
         try {
-            manager.addStudent(students, 1, "Alice");   // valid
+            manager.addStudent(students, 1, "Alice");  
         } catch (IllegalArgumentException e) {
             System.out.println(e.getMessage());
         }
 
         try {
-            manager.addStudent(students, 2, "Bob");     // valid
+            manager.addStudent(students, 2, "Bob");    
         } catch (IllegalArgumentException e) {
             System.out.println(e.getMessage());
         }
 
         try {
-            manager.addStudent(students, -3, "John");   // invalid ID
+            manager.addStudent(students, -3, "John");   
         } catch (IllegalArgumentException e) {
             System.out.println(e.getMessage());
         }
 
         try {
-            manager.addStudent(students, 3, "");        // invalid name
+            manager.addStudent(students, 3, "");        
         } catch (IllegalArgumentException e) {
             System.out.println(e.getMessage());
         }
 
         System.out.println("\n---- SEARCH ----");
-        manager.searchStudent(students, 1);  // found
-        manager.searchStudent(students, 10); // not found
+        manager.searchStudent(students, 1);  
+        manager.searchStudent(students, 10); 
 
         System.out.println("\n---- REMOVE ----");
         manager.removeStudent(students, 2);
